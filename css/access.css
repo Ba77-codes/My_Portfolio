@@ -1,0 +1,76 @@
+.access{
+  max-width: 900px;
+margin:30px 0;
+padding:0 20px;
+text-align: center;
+background-color:#d40000;
+
+}
+
+.access-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: stretch; /* ← 高さを揃える */
+  gap: 10px;
+}
+
+.access-title{
+
+  font-size: 35px;
+  letter-spacing: 3px;
+  margin-bottom: 10px;
+  font-weight: bold;
+  position: relative;
+  color: #fff;
+  text-shadow: 0 1px 3px rgba(0,0,0,0.3);
+}
+.access-catch{
+  color: #fff;
+}
+
+.access-title::after {
+  content: "";
+  
+  display: block;
+  width: 60px;
+  height: 2px;
+  background: #fff;
+  margin: 1px auto 0;
+}
+
+.access-info {
+  margin-right: 10px;
+  margin-bottom: 10px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  flex:1;
+  border: 1px solid rgba(0,0,0,0.1);
+  box-shadow: 0 0 10px rgba(0,0,0,0.08);
+}
+
+.access-info h3 {
+
+  font-size: 22px;
+  margin-bottom: 10px;
+  
+  padding-left: 10px;
+}
+
+.access-info p {
+  margin-bottom: 8px;
+}
+
+
+.access-map {
+  flex: 1;
+  margin-bottom: 10px;
+}
+
+.access-map iframe {
+  width: 100%;
+  height: 100%; /* ← info と高さを揃える */
+  border-radius: 8px;
+  border: 1px solid rgba(0,0,0,0.1);
+  box-shadow: 0 0 10px rgba(0,0,0,0.08);
+}

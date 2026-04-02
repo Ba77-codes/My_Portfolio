@@ -1,0 +1,49 @@
+/* =========================
+   Concept Section
+========================= */
+/*中央揃えになって余白も生まれる*/
+.concept{
+    max-width:900px;/*800~1000*/
+    margin:60px auto;
+    padding: 0 20px;
+    text-align:center;
+}
+
+.concept-title {
+  font-size: 35px;
+  letter-spacing: 3px;
+  margin-bottom: 10px;
+
+  font-weight: bold;
+}
+
+.concept-catch{
+font-size:20px;
+margin-bottom:10px;
+font-weight: bold;
+  letter-spacing: 1px;
+
+}
+
+
+.concept-text {
+  font-size: 15px;
+  line-height: 1.9;
+  color: #444;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+
+.concept-title {
+  position: relative;
+}/*装飾のときはpositionにrelativeをつける*/
+
+.concept-title::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 3px;
+  background: #d40000;
+  margin: 10px auto 0;
+}

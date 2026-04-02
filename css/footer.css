@@ -1,0 +1,14 @@
+.footer {
+  width: 100%; /* ← フッターは全幅でOK */
+  text-align: center;
+
+}
+
+/* バナー画像のサイズ調整 */
+.footer-banner {
+  max-width: 900px; /* ← ここを好きな幅にする */
+  width: 100%;
+  height: auto;
+  margin: 0 auto;
+  display: block;
+}
